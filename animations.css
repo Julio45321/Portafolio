@@ -1,0 +1,133 @@
+/* ==========================================================================
+   ANIMATIONS.CSS — Animaciones reutilizables para todo el portafolio
+   ========================================================================== */
+
+/* ---------- Fade Up ---------- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.anim-fade-up { opacity: 0; }
+.anim-fade-up.in-view {
+  animation: fadeUp var(--transition-entrance) forwards;
+}
+
+/* ---------- Slide (izquierda / derecha) ---------- */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.anim-slide-left  { opacity: 0; }
+.anim-slide-right { opacity: 0; }
+.anim-slide-left.in-view  { animation: slideInLeft var(--transition-entrance) forwards; }
+.anim-slide-right.in-view { animation: slideInRight var(--transition-entrance) forwards; }
+
+/* ---------- Zoom (tarjetas: scale 0.95 → 1) ---------- */
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.anim-zoom { opacity: 0; }
+.anim-zoom.in-view { animation: zoomIn var(--transition-entrance) forwards; }
+
+/* Utilidad de retraso escalonado, para hijos consecutivos */
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.32s; }
+.delay-3 { animation-delay: 0.49s; }
+.delay-4 { animation-delay: 0.66s; }
+.delay-5 { animation-delay: 0.83s; }
+.delay-6 { animation-delay: 1.0s; }
+.delay-7 { animation-delay: 1.17s; }
+.delay-8 { animation-delay: 1.34s; }
+.delay-9 { animation-delay: 1.51s; }
+.delay-10 { animation-delay: 1.68s; }
+
+/* ---------- Tarjetas flotando ---------- */
+@keyframes floatCard {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%      { transform: translateY(-10px) rotate(0.4deg); }
+}
+.anim-float {
+  animation: floatCard 4.5s ease-in-out infinite;
+}
+
+/* ---------- Botones con brillo (barrido de luz, sin sombra extra) ---------- */
+.btn--primary {
+  position: relative;
+  overflow: hidden;
+}
+.btn--primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+}
+.btn--primary:hover::after {
+  left: 125%;
+}
+
+/* ---------- Flecha de scroll (rebote suave) ---------- */
+@keyframes bounceArrow {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(7px); }
+}
+.anim-bounce {
+  animation: bounceArrow 2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .anim-bounce { animation: none !important; }
+}
+
+/* ---------- Texto escribiéndose (typewriter) ---------- */
+.typewriter {
+  display: inline-block;
+  border-right: 2px solid var(--color-accent-cyan);
+  white-space: nowrap;
+  overflow: hidden;
+  animation: blinkCaret 0.8s step-end infinite;
+}
+@keyframes blinkCaret {
+  0%, 100% { border-color: transparent; }
+  50%      { border-color: var(--color-accent-cyan); }
+}
+
+/* Respeta la preferencia de reducción de movimiento del usuario */
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up,
+  .anim-slide-left,
+  .anim-slide-right,
+  .anim-zoom {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .anim-float,
+  .btn--primary:hover,
+  .typewriter {
+    animation: none !important;
+  }
+}
+
+/*==============================
+    ANIMACIÓN DE ENTRADA
+===============================*/
+
+.hidden-section{
+    opacity:0;
+    transform:translateY(80px);
+    transition:all .8s ease;
+}
+
+.show-section{
+    opacity:1;
+    transform:translateY(0);
+}

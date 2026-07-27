@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Julio César Ramos | Desarrollador Full Stack — Angular, Ionic, Firebase</title>
+  <meta name="description" content="Portafolio de Julio César Ramos, desarrollador full stack especializado en aplicaciones web y móviles con Angular, Ionic, Firebase y PHP. Conoce AppAbarcaLab y otros proyectos.">
+  <meta name="keywords" content="desarrollador full stack, Angular, Ionic, Firebase, PHP, desarrollo web, desarrollo móvil, portafolio, México">
+  <meta name="author" content="Julio César Ramos">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tu-dominio.com/">
+
+  <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tu-dominio.com/">
+  <meta property="og:title" content="Julio César Ramos | Desarrollador Full Stack">
+  <meta property="og:description" content="Desarrollo aplicaciones web y móviles con Angular, Ionic y Firebase. Conoce mis proyectos, incluyendo AppAbarcaLab.">
+  <meta property="og:image" content="https://tu-dominio.com/assets/og-cover.png">
+  <meta property="og:locale" content="es_MX">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Julio César Ramos | Desarrollador Full Stack">
+  <meta name="twitter:description" content="Desarrollo aplicaciones web y móviles con Angular, Ionic y Firebase.">
+  <meta name="twitter:image" content="https://tu-dominio.com/assets/og-cover.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Íconos (Lucide) -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <div class="cursor-light"></div>
+
+    <div class="bg-ambient" aria-hidden="true">
+    <span class="bg-ambient__orb bg-ambient__orb--one"></span>
+    <span class="bg-ambient__orb bg-ambient__orb--two"></span>
+    <span class="bg-ambient__orb bg-ambient__orb--three"></span>
+  </div>
+
+    <div class="loading-screen" id="loadingScreen">
+    <div class="loading-screen__logo">
+      <span class="loading-screen__brand">JC<span class="navbar__brand-dot">.</span></span>
+      <span class="loading-screen__sub">software</span>
+    </div>
+    <p class="loading-screen__text">Loading<span class="loading-screen__dots">...</span></p>
+  </div>
+
+  <div class="custom-cursor" id="customCursor">
+    <span class="custom-cursor__text">VER</span>
+  </div>
+  <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <a href="#hero" class="navbar__brand">
+        <span class="navbar__brand-main">JC<span class="navbar__brand-dot">.</span></span>
+        <span class="navbar__brand-sub">software</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu">
+        <a href="#hero" class="navbar__link is-active">Hero</a>
+        <a href="#sobre-mi" class="navbar__link">Sobre mí</a>
+        <a href="#tecnologias" class="navbar__link">Tecnologías</a>
+        <a href="#proyecto-destacado" class="navbar__link">Proyecto Destacado</a>
+        <a href="#galeria" class="navbar__link">Galería</a>
+        <a href="#otros-proyectos" class="navbar__link">Otros proyectos</a>
+        <a href="#contacto" class="navbar__link navbar__link--cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <span class="hero__glow hero__glow--one"></span>
+    <span class="hero__glow hero__glow--two"></span>
+
+    <div class="container hero__container">
+
+      <div class="hero__content">
+        <p class="hero__eyebrow anim-fade-up delay-1">// desarrollador.full-stack</p>
+
+        <h1 class="hero__title">
+          <span class="hero__title-line anim-fade-up delay-2">Hola. Soy</span>
+          <span class="hero__title-line hero__name anim-fade-up delay-3">Julio César Ramos.</span>
+        </h1>
+
+        <p class="hero__tagline anim-fade-up delay-4">Desarrollando soluciones digitales desde cero.</p>
+
+        <p class="hero__subtitle anim-fade-up delay-5">
+          Desarrollo aplicaciones web y móviles enfocadas en rendimiento, experiencia de usuario y soluciones empresariales utilizando Angular, Ionic, Firebase y PHP.
+        </p>
+
+        <p class="hero__subtitle hero__subtitle--secondary anim-fade-up delay-6">
+          Construyo aplicaciones Web y móviles utilizando Angular, Ionic y Firebase. Especializado en crear soluciones reales para empresas.
+        </p>
+
+        <div class="hero__stack anim-fade-up delay-7">
+          <span class="tech-pill">Angular</span>
+          <span class="tech-pill">Ionic</span>
+          <span class="tech-pill">Firebase</span>
+          <span class="tech-pill">PHP</span>
+          <span class="tech-pill">TypeScript</span>
+        </div>
+
+        <div class="hero__actions anim-fade-up delay-8">
+          <a href="#galeria" class="btn btn--primary">Ver proyectos</a>
+          <a href="assets/cv.pdf" download class="btn btn--outline">Descargar CV</a>
+        </div>
+      </div>
+
+      <div class="hero__editor anim-zoom delay-2 anim-float">
+        <div class="editor-window">
+          <div class="editor-window__bar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="editor-window__filename">julio.dev</span>
+          </div>
+          <div class="editor-window__body">
+            <p class="code-line"><span class="code-comment">// bienvenido a mi portafolio</span></p>
+            <p class="code-line"><span class="code-keyword">const</span> <span class="code-var">dev</span> = {</p>
+            <p class="code-line code-indent"><span class="code-key">nombre:</span> <span class="code-string">"Julio César Ramos"</span>,</p>
+            <p class="code-line code-indent"><span class="code-key">rol:</span> <span class="code-string typewriter" id="typewriter"></span></p>
+            <p class="code-line">}</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#sobre-mi" class="hero__scroll anim-fade-up delay-9" aria-label="Ir a la siguiente sección">
+      <span class="scroll-circle">
+        <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </a>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="sobre-mi" class="about">
+    <div class="container">
+      <div class="about__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="about__title anim-fade-up delay-1">Sobre mí</p>
+
+        <p class="about__subtitle anim-fade-up delay-2">No solo escribo código.</p>
+
+        <p class="about__paragraph anim-fade-up delay-3">
+          Durante los últimos meses desarrollé una aplicación empresarial completa para laboratorios clínicos, participando desde el diseño hasta la implementación.
+        </p>
+
+        <div class="about__specialty anim-fade-up delay-4">
+          <p class="about__specialty-label">Especializado en:</p>
+          <ul class="about__specialty-list">
+            <li><span class="about__check">✓</span> Angular</li>
+            <li><span class="about__check">✓</span> Ionic</li>
+            <li><span class="about__check">✓</span> Firebase</li>
+            <li><span class="about__check">✓</span> PHP</li>
+          </ul>
+        </div>
+
+        <div class="about__photo anim-zoom delay-5">
+          <img src="assets/screenshots/yo.png" alt="Julio César Ramos">
+        </div>
+
+        <span class="about__rule"></span>
+
+        <div class="about__cards">
+          <div class="about__card premium-card anim-zoom delay-6">
+            <span class="about__card-icon">
+              <i data-lucide="monitor"></i>
+            </span>
+            <p class="about__card-title">Desarrollo Web</p>
+            <ul class="about__card-tags">
+              <li>Angular</li>
+              <li>Ionic</li>
+              <li>Firebase</li>
+            </ul>
+          </div>
+
+          <div class="about__card premium-card anim-zoom delay-7">
+            <span class="about__card-icon">
+              <i data-lucide="smartphone"></i>
+            </span>
+            <p class="about__card-title">Aplicaciones móviles</p>
+            <ul class="about__card-tags">
+              <li>Android</li>
+              <li>Responsive</li>
+              <li>APIs REST</li>
+            </ul>
+          </div>
+
+          <div class="about__card premium-card anim-fade-up delay-8">
+            <span class="about__card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.5c2.6 1.7 4.2 4.6 4.2 8.1 0 2-.6 3.9-1.6 5.4l-2.6 3.5-2.6-3.5c-1-1.5-1.6-3.4-1.6-5.4 0-3.5 1.6-6.4 4.2-8.1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="12" cy="10.5" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9 18.5 7.5 21M15 18.5 16.5 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <p class="about__card-title">Soluciones empresariales</p>
+            <ul class="about__card-tags">
+              <li>Arquitectura</li>
+              <li>UI / UX</li>
+              <li>Optimización</li>
+            </ul>
+          </div>
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#tecnologias" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="tecnologias" class="tech">
+    <div class="container">
+      <div class="tech__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="tech__eyebrow anim-fade-up delay-1">Tecnologías</p>
+        <h2 class="tech__title anim-fade-up delay-2">Las herramientas que utilizo para crear aplicaciones web y móviles modernas.</h2>
+
+        <span class="about__rule"></span>
+
+        <div class="tech__columns">
+
+          <div class="tech__col premium-card anim-zoom delay-3">
+            <div class="tech__col-header">
+              <span class="tech__col-icon"><i data-lucide="code-2"></i></span>
+              <p class="tech__col-title">Frontend</p>
+            </div>
+
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">Angular</span><span class="skill__value">100%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:100%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">Ionic</span><span class="skill__value">100%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:100%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">TypeScript</span><span class="skill__value">90%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:90%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">HTML</span><span class="skill__value">95%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:95%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">CSS</span><span class="skill__value">90%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:90%"></div></div>
+            </div>
+          </div>
+
+          <div class="tech__col premium-card anim-zoom delay-4">
+            <div class="tech__col-header">
+              <span class="tech__col-icon"><i data-lucide="server"></i></span>
+              <p class="tech__col-title">Backend</p>
+            </div>
+
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">Firebase</span><span class="skill__value">95%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:95%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">PHP</span><span class="skill__value">80%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:80%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">MySQL</span><span class="skill__value">75%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:75%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill__row"><span class="skill__name">REST API</span><span class="skill__value">90%</span></div>
+              <div class="skill__track"><div class="skill__bar" style="width:90%"></div></div>
+            </div>
+          </div>
+
+          <div class="tech__col premium-card anim-zoom delay-5">
+            <div class="tech__col-header">
+              <span class="tech__col-icon"><i data-lucide="wrench"></i></span>
+              <p class="tech__col-title">Herramientas</p>
+            </div>
+
+            <div class="tech__chips">
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="git-branch"></i></span>Git</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="code"></i></span>VS Code</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="smartphone"></i></span>Android Studio</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="send"></i></span>Postman</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="flame"></i></span>Firebase Console</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="pen-tool"></i></span>Figma</span>
+              <span class="tech-badge"><span class="tech-badge__icon"><i data-lucide="github"></i></span>GitHub</span>
+            </div>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#proyecto-destacado" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="proyecto-destacado" class="featured">
+    <div class="container">
+      <div class="featured__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="featured__eyebrow anim-fade-up delay-1">Proyecto Destacado</p>
+        <h2 class="featured__title anim-fade-up delay-2">App Empresarial para Laboratorios</h2>
+
+        <span class="about__rule"></span>
+
+        <div class="featured__columns">
+          <div class="featured__col featured__col--text anim-slide-left delay-3">
+            <p class="featured__col-label">Texto</p>
+
+            <div class="featured__block">
+              <p class="featured__block-label">descripción</p>
+              <p class="featured__description">
+                Desarrollé una aplicación completa para laboratorios clínicos utilizando Ionic, Angular y Firebase. Participé desde el diseño hasta la implementación.
+              </p>
+            </div>
+
+            <div class="featured__block">
+              <p class="featured__block-label">características</p>
+              <ul class="featured__features">
+                <li><span class="about__check">✓</span> Inicio de sesión</li>
+                <li><span class="about__check">✓</span> CRUD</li>
+                <li><span class="about__check">✓</span> Usuarios</li>
+                <li><span class="about__check">✓</span> Firebase</li>
+                <li><span class="about__check">✓</span> Android</li>
+                <li><span class="about__check">✓</span> Web</li>
+              </ul>
+            </div>
+
+            <div class="featured__block">
+              <p class="featured__block-label">tecnologías</p>
+              <div class="featured__tech-list">
+                <span class="tech-badge">
+                  <span class="tech-badge__icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5 20 6v6c0 5-3.4 8.7-8 9.5-4.6-.8-8-4.5-8-9.5V6l8-3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                  </span>
+                  Angular
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="4" stroke="currentColor" stroke-width="1.4"/></svg>
+                  </span>
+                  Ionic
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 21 13 2.5c.4 3 1.6 5 3.6 6.7C19 11.2 20 13.4 20 15.5A6.5 6.5 0 0 1 7 17c0-1.6.6-2.7 1.6-3.8.3 1.6 1 2.4 2 3 .1-2.2-.5-3.6-1.8-5.2C7.6 9.7 6.3 12 6 21Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                  </span>
+                  Firebase
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon tech-badge__icon--text">Php</span>
+                  PHP
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon tech-badge__icon--text">Ts</span>
+                  TypeScript
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m8.5 8-3 8.5M15.5 8l3 8.5M13.5 8l-3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  </span>
+                  HTML
+                </span>
+                <span class="tech-badge">
+                  <span class="tech-badge__icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 3H4.8L5.3 8M9 3l1 12.5L6.5 17M9 3H19l-.5 5H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  CSS
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured__screenshot premium-card image-hover">
+              <img class="image-hover__img" src="assets/screenshots/login.PNG" alt="Captura de inicio de sesión">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>App </span>
+              </div>
+            </div>
+
+        <span class="about__rule"></span>
+
+        <div class="featured__stats-wrap">
+          <p class="featured__stats-title anim-fade-up delay-5">Estadísticas</p>
+          <div class="featured__stats">
+            <div class="featured__stat anim-fade-up delay-6">
+              <p class="featured__stat-number"><span class="counter" data-target="60" data-prefix="+">0</span></p>
+              <p class="featured__stat-label">Formularios</p>
+            </div>
+            <div class="featured__stat anim-fade-up delay-7">
+              <p class="featured__stat-number"><span class="counter" data-target="2">0</span></p>
+              <p class="featured__stat-label">Usuarios</p>
+            </div>
+            <div class="featured__stat anim-fade-up delay-8">
+              <p class="featured__stat-number"><span class="counter" data-target="3">0</span></p>
+              <p class="featured__stat-label">Plataformas</p>
+            </div>
+            <div class="featured__stat anim-fade-up delay-9">
+              <p class="featured__stat-number"><span class="counter" data-target="100" data-suffix="%">0</span></p>
+              <p class="featured__stat-label">Firebase</p>
+            </div>
+          </div>
+        </div>
+
+        <span class="about__rule"></span>
+
+        <div class="featured__actions anim-fade-up delay-10">
+          <a href="#" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
+          <a href="#galeria" class="btn btn--primary">Ver galería</a>
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#caracteristicas" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="caracteristicas" class="features">
+    <div class="container">
+
+      <span class="about__rule"></span>
+
+      <p class="features__eyebrow anim-fade-up delay-1">AppAbarcaLab</p>
+      <h2 class="features__title anim-fade-up delay-2">Características principales</h2>
+      <p class="features__subtitle anim-fade-up delay-3">Aplicación empresarial para laboratorios</p>
+
+      <span class="about__rule"></span>
+
+      <div class="features-grid">
+
+        <div class="feature-card premium-card anim-zoom delay-4">
+          <span class="feature-card__icon"><i data-lucide="shield-check"></i></span>
+          <p class="feature-card__text">Inicio de sesión seguro</p>
+        </div>
+
+        <div class="feature-card premium-card anim-zoom delay-5">
+          <span class="feature-card__icon"><i data-lucide="users"></i></span>
+          <p class="feature-card__text">Gestión de usuarios</p>
+        </div>
+
+        <div class="feature-card premium-card anim-zoom delay-6">
+          <span class="feature-card__icon"><i data-lucide="clipboard-list"></i></span>
+          <p class="feature-card__text">Más de 60 formularios</p>
+        </div>
+
+        <div class="feature-card premium-card anim-zoom delay-7">
+          <span class="feature-card__icon"><i data-lucide="cloud"></i></span>
+          <p class="feature-card__text">Firebase</p>
+        </div>
+
+        <div class="feature-card premium-card anim-zoom delay-8">
+          <span class="feature-card__icon"><i data-lucide="smartphone"></i></span>
+          <p class="feature-card__text">Android + Web</p>
+        </div>
+
+        <div class="feature-card premium-card anim-zoom delay-9">
+          <span class="feature-card__icon"><i data-lucide="zap"></i></span>
+          <p class="feature-card__text">Alto rendimiento</p>
+        </div>
+
+      </div>
+
+      <span class="about__rule"></span>
+
+      <span class="about__rule"></span>
+
+      <div class="features__stats">
+        <div class="features__stat anim-fade-up delay-4">
+          <p class="features__stat-number"><span class="counter" data-target="60" data-suffix="+">0</span></p>
+          <p class="features__stat-label">Formularios</p>
+        </div>
+        <div class="features__stat anim-fade-up delay-5">
+          <p class="features__stat-number"><span class="counter" data-target="2">0</span></p>
+          <p class="features__stat-label">Plataformas</p>
+        </div>
+        <div class="features__stat anim-fade-up delay-6">
+          <p class="features__stat-number"><span class="counter" data-target="100" data-suffix="%">0</span></p>
+          <p class="features__stat-label">Responsive</p>
+        </div>
+        <div class="features__stat anim-fade-up delay-7">
+          <p class="features__stat-number"><span class="counter" data-target="6">0</span></p>
+          <p class="features__stat-label">Meses de desarrollo</p>
+        </div>
+        <div class="features__stat anim-fade-up delay-8">
+          <p class="features__stat-number">Firebase</p>
+          <p class="features__stat-label">Base de datos</p>
+        </div>
+      </div>
+
+      <span class="about__rule"></span>
+
+      <a href="#galeria" class="about__scroll" aria-label="Ir a la siguiente sección">
+        <span class="scroll-circle">
+          <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="retos-tecnicos" class="challenges">
+    <div class="container">
+      <div class="challenges__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="challenges__eyebrow anim-fade-up delay-1">Retos técnicos</p>
+        <h2 class="challenges__title anim-fade-up delay-2">Retos técnicos que resolví</h2>
+        <p class="challenges__subtitle anim-fade-up delay-3">
+          Durante el desarrollo de AppAbarcaLab enfrenté distintos desafíos técnicos.
+          Estas son algunas de las soluciones que implementé.
+        </p>
+
+        <span class="about__rule"></span>
+
+        <div class="challenges__grid">
+
+          <div class="challenge-card premium-card anim-zoom delay-4">
+            <span class="challenge-card__tag">Arquitectura</span>
+            <div class="challenge-card__header">
+              <span class="challenge-card__icon">📋</span>
+              <p class="challenge-card__title">Gestión de más de 60 formularios</p>
+            </div>
+            <div class="challenge-card__body">
+              <div class="challenge-card__block challenge-card__block--problem">
+                <p class="challenge-card__block-label">Problema</p>
+                <p class="challenge-card__block-text">Era necesario mantener decenas de formularios diferentes sin duplicar lógica.</p>
+              </div>
+              <div class="challenge-card__block challenge-card__block--solution">
+                <p class="challenge-card__block-label">Solución</p>
+                <p class="challenge-card__block-text">Diseñé una estructura reutilizable basada en componentes y servicios para facilitar el mantenimiento y futuras ampliaciones.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="challenge-card premium-card anim-zoom delay-5">
+            <span class="challenge-card__tag">Firebase</span>
+            <div class="challenge-card__header">
+              <span class="challenge-card__icon">☁️</span>
+              <p class="challenge-card__title">Integración con Firebase</p>
+            </div>
+            <div class="challenge-card__body">
+              <div class="challenge-card__block challenge-card__block--problem">
+                <p class="challenge-card__block-label">Problema</p>
+                <p class="challenge-card__block-text">La aplicación necesitaba sincronizar información entre distintos usuarios.</p>
+              </div>
+              <div class="challenge-card__block challenge-card__block--solution">
+                <p class="challenge-card__block-label">Solución</p>
+                <p class="challenge-card__block-text">Implementé Firestore para almacenar la información y administrar los datos de forma centralizada.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="challenge-card premium-card anim-zoom delay-6">
+            <span class="challenge-card__tag">Multiplataforma</span>
+            <div class="challenge-card__header">
+              <span class="challenge-card__icon">📱</span>
+              <p class="challenge-card__title">Aplicación multiplataforma</p>
+            </div>
+            <div class="challenge-card__body">
+              <div class="challenge-card__block challenge-card__block--problem">
+                <p class="challenge-card__block-label">Problema</p>
+                <p class="challenge-card__block-text">El sistema debía funcionar correctamente en Android y en navegador.</p>
+              </div>
+              <div class="challenge-card__block challenge-card__block--solution">
+                <p class="challenge-card__block-label">Solución</p>
+                <p class="challenge-card__block-text">Utilicé Ionic y Angular para mantener una sola base de código compatible con ambas plataformas.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="challenge-card premium-card anim-zoom delay-7">
+            <span class="challenge-card__tag">UX</span>
+            <div class="challenge-card__header">
+              <span class="challenge-card__icon">⚡</span>
+              <p class="challenge-card__title">Experiencia de usuario</p>
+            </div>
+            <div class="challenge-card__body">
+              <div class="challenge-card__block challenge-card__block--problem">
+                <p class="challenge-card__block-label">Problema</p>
+                <p class="challenge-card__block-text">Los formularios contienen mucha información y debían seguir siendo fáciles de usar.</p>
+              </div>
+              <div class="challenge-card__block challenge-card__block--solution">
+                <p class="challenge-card__block-label">Solución</p>
+                <p class="challenge-card__block-text">Organicé los componentes con una interfaz clara, navegación sencilla y validaciones para reducir errores durante la captura.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#caracteristicas" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <div class="section-divider"></div>
+
+  <section id="galeria" class="gallery">
+    <div class="container">
+      <div class="gallery__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="gallery__eyebrow anim-fade-up delay-1">Galería</p>
+        <h2 class="gallery__title anim-fade-up delay-2">Así luce la aplicación</h2>
+        <p class="gallery__subtitle anim-fade-up delay-3">
+          Algunas pantallas de la aplicación empresarial desarrollada para laboratorios clínicos.
+        </p>
+
+        <div class="gallery__filters anim-fade-up delay-4">
+          <button type="button" class="filter-btn is-active">Todas</button>
+          <button type="button" class="filter-btn">Login</button>
+          <button type="button" class="filter-btn">Dashboard</button>
+          <button type="button" class="filter-btn">Formularios</button>
+          <button type="button" class="filter-btn">Administración</button>
+        </div>
+
+        <div class="gallery__grid">
+
+          <div class="gallery__card premium-card anim-zoom delay-5">
+            <div class="gallery__image image-hover">
+              <img class="gallery-image image-hover__img" src="assets/screenshots/1.png" alt="Pantalla Login">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <p class="gallery__card-name">Pantalla Login</p>
+            <p class="gallery__card-description">Autenticación mediante Firebase.</p>
+            <p class="gallery__card-tech">Angular • Ionic</p>
+          </div>
+
+          <div class="gallery__card premium-card anim-zoom delay-6">
+            <div class="gallery__image image-hover">
+              <img class="gallery-image image-hover__img" src="assets/screenshots/2.png" alt="Lista de pacientes">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <p class="gallery__card-name">Lista de pacientes</p>
+            <p class="gallery__card-description">CRUD completo.</p>
+            <p class="gallery__card-tech">Angular • Firestore</p>
+          </div>
+
+          <div class="gallery__card premium-card anim-zoom delay-7">
+            <div class="gallery__image image-hover">
+              <img class="gallery-image image-hover__img" src="assets/screenshots/3.png" alt="Formulario de registro">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <p class="gallery__card-name">Formulario de registro</p>
+            <p class="gallery__card-description">Formularios dinámicos con validaciones.</p>
+            <p class="gallery__card-tech">Angular • Reactive Forms</p>
+          </div>
+
+          <div class="gallery__card premium-card anim-zoom delay-8">
+            <div class="gallery__image image-hover">
+              <img class="gallery-image image-hover__img" src="assets/screenshots/4.png" alt="Panel de administración">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <p class="gallery__card-name">Panel de administración</p>
+            <p class="gallery__card-description">Gestión de usuarios y permisos.</p>
+            <p class="gallery__card-tech">Angular • Firebase</p>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#otros-proyectos" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="otros-proyectos" class="otros">
+    <div class="container">
+      <div class="otros__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="otros__eyebrow anim-fade-up delay-1">Otros proyectos</p>
+        <h2 class="otros__title anim-fade-up delay-2">Otros desarrollos y módulos que muestran diferentes habilidades técnicas.</h2>
+
+        <span class="about__rule"></span>
+
+        <div class="otros__grid">
+
+          <div class="project-card premium-card anim-zoom delay-3">
+              <div class="gallery__image image-hover">
+              <span class="project-card__tag">Full Stack</span>
+              <img class="gallery-image image-hover__img" src="assets/screenshots/pac.png" alt="Gestión de Pacientes">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__title">Gestión de Pacientes</p>
+              <p class="project-card__description">Módulo para la gestión de pacientes con autenticación y almacenamiento en Firebase.</p>
+              <p class="project-card__tech">Angular • Firebase</p>
+              <div class="project-card__actions">
+                <a href="#" target="_blank" rel="noopener" class="project-card__btn">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="#" class="project-card__btn project-card__btn--primary">
+                  Ver más <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card premium-card anim-zoom delay-4">
+              <div class="gallery__image image-hover">
+              <span class="project-card__tag">Full Stack</span>
+              <img class="gallery-image image-hover__img" src="assets/screenshots/inv.png" alt="Control de Inventario">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__title">Control de Inventario</p>
+              <p class="project-card__description">Aplicación móvil para control de inventario con sincronización de datos en tiempo real.</p>
+              <p class="project-card__tech">Ionic • Firebase</p>
+              <div class="project-card__actions">
+                <a href="#" target="_blank" rel="noopener" class="project-card__btn">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="#" class="project-card__btn project-card__btn--primary">
+                  Ver más <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card premium-card anim-zoom delay-5">
+             <div class="gallery__image image-hover">
+              <span class="project-card__tag">Full Stack</span>
+              <img class="gallery-image image-hover__img" src="assets/screenshots/das.png" alt="Dashboard Administrativo">
+              <div class="image-hover__overlay">
+                <i data-lucide="search"></i>
+                <span>Ver imagen</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__title">Dashboard Administrativo</p>
+              <p class="project-card__description">Panel web para visualización de métricas y administración de usuarios y permisos.</p>
+              <p class="project-card__tech">Angular • PHP</p>
+              <div class="project-card__actions">
+                <a href="#" target="_blank" rel="noopener" class="project-card__btn">
+                  <i data-lucide="github"></i> GitHub
+                </a>
+                <a href="#" class="project-card__btn project-card__btn--primary">
+                  Ver más <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#contacto" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+<section id="timeline" class="timeline-section">
+    <div class="container">
+      <div class="timeline-section__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="timeline-section__eyebrow anim-fade-up delay-1">Nuestro estilo</p>
+        <h2 class="timeline-section__title anim-fade-up delay-2">Cronología del desarrollo</h2>
+        <p class="timeline-section__subtitle anim-fade-up delay-3">
+          Así evolucionó AppAbarcaLab desde la planificación hasta convertirse
+          en una aplicación empresarial completamente funcional.
+        </p>
+
+        <span class="about__rule"></span>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content anim-slide-right">
+              <span class="timeline-content__icon"><i data-lucide="clipboard-list"></i></span>
+              <p class="timeline-content__title">Planeación</p>
+              <p class="timeline-content__text">
+                Se definieron los requerimientos, la estructura general
+                del sistema y los módulos principales.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content anim-slide-left">
+              <span class="timeline-content__icon"><i data-lucide="palette"></i></span>
+              <p class="timeline-content__title">Diseño</p>
+              <p class="timeline-content__text">
+                Se diseñaron los formularios, interfaces y experiencia
+                de usuario pensando en laboratorios clínicos.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content anim-slide-right">
+              <span class="timeline-content__icon"><i data-lucide="code-2"></i></span>
+              <p class="timeline-content__title">Desarrollo</p>
+              <p class="timeline-content__text">
+                Se implementaron más de 60 formularios, autenticación,
+                usuarios y navegación.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content anim-slide-left">
+              <span class="timeline-content__icon"><i data-lucide="flame"></i></span>
+              <p class="timeline-content__title">Firebase</p>
+              <p class="timeline-content__text">
+                Integración de Firestore, autenticación y almacenamiento seguro.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content anim-slide-right">
+              <span class="timeline-content__icon"><i data-lucide="rocket"></i></span>
+              <p class="timeline-content__title">Optimización</p>
+              <p class="timeline-content__text">
+                Se mejoró rendimiento, arquitectura, componentes reutilizables
+                y experiencia de usuario.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot timeline-dot--current"></div>
+            <div class="timeline-content anim-slide-left">
+              <span class="timeline-content__icon"><i data-lucide="check-circle"></i></span>
+              <p class="timeline-content__title">Proyecto actual</p>
+              <p class="timeline-content__text">
+                Aplicación empresarial lista para pruebas y despliegue.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#contacto" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="impacto" class="impact">
+    <div class="container">
+      <div class="impact__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="impact__eyebrow anim-fade-up delay-1">Impacto</p>
+        <h2 class="impact__title anim-fade-up delay-2">Resultados del proyecto</h2>
+        <p class="impact__subtitle anim-fade-up delay-3">
+          AppAbarcaLab permitió centralizar procesos, automatizar registros
+          y facilitar el trabajo diario mediante una aplicación empresarial
+          multiplataforma.
+        </p>
+
+        <span class="about__rule"></span>
+
+        <div class="impact__grid">
+
+         <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="file-text"></i></span>
+            <p class="impact-card__number"><span class="counter" data-target="60" data-suffix="+">0</span></p>
+            <p class="impact-card__title">Formularios digitalizados</p>
+            <p class="impact-card__text">Más de 60 procesos del laboratorio se integraron en una sola aplicación.</p>
+          </div>
+
+          <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="users"></i></span>
+            <p class="impact-card__number">Roles</p>
+            <p class="impact-card__title">Gestión de usuarios</p>
+            <p class="impact-card__text">Control de acceso mediante roles y autenticación segura.</p>
+          </div>
+
+          <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="flame"></i></span>
+            <p class="impact-card__number">Firebase</p>
+            <p class="impact-card__title">Sincronización</p>
+            <p class="impact-card__text">Sincronización en tiempo real entre todos los usuarios.</p>
+          </div>
+
+          <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="smartphone"></i></span>
+            <p class="impact-card__number"><span class="counter" data-target="2">0</span></p>
+            <p class="impact-card__title">Multiplataforma</p>
+            <p class="impact-card__text">Una sola base de código para Android y Web.</p>
+          </div>
+
+          <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="zap"></i></span>
+            <p class="impact-card__number">Modular</p>
+            <p class="impact-card__title">Arquitectura modular</p>
+            <p class="impact-card__text">Componentes reutilizables que facilitan el mantenimiento.</p>
+          </div>
+
+         <div class="impact-card premium-card anim-zoom">
+            <span class="impact-card__icon"><i data-lucide="rocket"></i></span>
+            <p class="impact-card__number"><span class="counter" data-target="6">0</span></p>
+            <p class="impact-card__title">Desarrollo continuo</p>
+            <p class="impact-card__text">Más de seis meses de trabajo implementando mejoras constantes.</p>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <a href="#contacto" class="about__scroll" aria-label="Ir a la siguiente sección">
+          <span class="scroll-circle">
+            <svg class="scroll-icon anim-bounce" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 5.5L8 11.5L14 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <div class="section-divider"></div>
+
+  <section id="contacto" class="contact">
+    <div class="container">
+      <div class="contact-container">
+
+        <span class="about__rule"></span>
+
+        <p class="contact__eyebrow anim-fade-up delay-1">Contacto</p>
+        <h2 class="contact__title anim-fade-up delay-2">¿Hablamos sobre tu próximo proyecto?</h2>
+        <p class="contact__subtitle anim-fade-up delay-3">
+          Actualmente me encuentro disponible para colaborar en proyectos de desarrollo web y móvil.<br>
+          Si buscas un desarrollador comprometido con la calidad del software, estaré encantado de conversar.
+        </p>
+
+        <span class="about__rule"></span>
+
+        <div class="contact__grid">
+
+          <div class="contact__info anim-fade-up delay-4">
+            <p class="featured__col-label" style="text-align:left;">Información</p>
+
+            <div class="contact-card premium-card">
+              <span class="contact-card__icon"><i data-lucide="mail"></i></span>
+              <div class="contact-card__body">
+                <p class="contact-card__label">Correo</p>
+                <p class="contact-card__value">julio@email.com</p>
+              </div>
+            </div>
+
+            <div class="contact-card premium-card">
+              <span class="contact-card__icon"><i data-lucide="linkedin"></i></span>
+              <div class="contact-card__body">
+                <p class="contact-card__label">LinkedIn</p>
+                <p class="contact-card__value">https://www.linkedin.com/in/jcesar09/</p>
+              </div>
+            </div>
+
+            <div class="contact-card premium-card">
+              <span class="contact-card__icon"><i data-lucide="github"></i></span>
+              <div class="contact-card__body">
+                <p class="contact-card__label">GitHub</p>
+                <p class="contact-card__value">https://github.com/Julio45321</p>
+              </div>
+            </div>
+
+            <div class="contact-card premium-card">
+              <span class="contact-card__icon"><i data-lucide="map-pin"></i></span>
+              <div class="contact-card__body">
+                <p class="contact-card__label">México</p>
+                <p class="contact-card__value">Disponible para trabajo remoto</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap anim-fade-up delay-5">
+            <p class="featured__col-label" style="text-align:left;">Formulario</p>
+
+            <form class="contact-form" id="contactForm">
+              <input type="hidden" name="access_key" value="TU_ACCESS_KEY_AQUI">
+              <input type="hidden" name="subject" value="Nuevo mensaje desde el portafolio">
+              <input type="checkbox" name="botcheck" style="display:none;">
+
+              <div class="form-group">
+                <label class="form-label" for="cf-name">Nombre</label>
+                <input class="form-input" type="text" id="cf-name" name="name" placeholder="Tu nombre" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cf-email">Correo</label>
+                <input class="form-input" type="email" id="cf-email" name="email" placeholder="tucorreo@email.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cf-message">Mensaje</label>
+                <textarea class="form-input form-textarea" id="cf-message" name="message" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary form__submit" id="contactSubmit">
+                <span class="form__submit-text">Enviar mensaje</span> <i data-lucide="arrow-right"></i>
+              </button>
+
+              <p class="form__status" id="formStatus"></p>
+            </form>
+
+            <p class="form__note">
+              <i data-lucide="clock"></i>
+              Normalmente respondo en menos de 24 horas.
+            </p>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section id="metodologia" class="process">
+    <div class="container">
+      <div class="process__panel">
+
+        <span class="about__rule"></span>
+
+        <p class="process__eyebrow anim-fade-up delay-1">Mi metodología</p>
+        <h2 class="process__title anim-fade-up delay-2">Así desarrollo un proyecto<br>de principio a fin.</h2>
+        <p class="process__subtitle anim-fade-up delay-3">
+          Cada aplicación que desarrollo sigue un proceso que garantiza calidad,
+          organización y facilidad de mantenimiento.
+        </p>
+
+        <span class="about__rule"></span>
+
+        <div class="process__grid">
+
+          <div class="process__step premium-card anim-zoom delay-4">
+            <span class="process__step-icon">💡</span>
+            <p class="process__step-title">Análisis</p>
+            <p class="process__step-text">Entiendo los requerimientos del cliente y defino la arquitectura del proyecto.</p>
+          </div>
+
+          <div class="process__step premium-card anim-zoom delay-5">
+            <span class="process__step-icon">🎨</span>
+            <p class="process__step-title">Diseño</p>
+            <p class="process__step-text">Diseño interfaces intuitivas y una experiencia de usuario clara.</p>
+          </div>
+
+          <div class="process__step premium-card anim-zoom delay-6">
+            <span class="process__step-icon">💻</span>
+            <p class="process__step-title">Desarrollo</p>
+            <p class="process__step-text">Construyo la aplicación utilizando Angular, Ionic y Firebase.</p>
+          </div>
+
+          <div class="process__step premium-card anim-zoom delay-7">
+            <span class="process__step-icon">🧪</span>
+            <p class="process__step-title">Pruebas</p>
+            <p class="process__step-text">Valido cada módulo para asegurar estabilidad y rendimiento.</p>
+          </div>
+
+          <div class="process__step premium-card anim-zoom delay-8">
+            <span class="process__step-icon">🚀</span>
+            <p class="process__step-title">Implementación</p>
+            <p class="process__step-text">Publicación y mantenimiento de la aplicación.</p>
+          </div>
+
+        </div>
+
+        <span class="about__rule"></span>
+
+        <blockquote class="process__quote anim-fade-up delay-9">
+          <p class="process__quote-line process__quote-line--big">"No solo escribo código."</p>
+          <p class="process__quote-line process__quote-line--small">
+            Construyo soluciones que pueden mantenerse,<br>escalar y crecer.
+          </p>
+        </blockquote>
+
+        <div class="process__cta anim-fade-up delay-10">
+          <a href="#contacto" class="btn btn--primary">Trabajemos juntos <i data-lucide="arrow-right"></i></a>
+        </div>
+
+        <span class="about__rule"></span>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+
+      <span class="about__rule"></span>
+
+      <div class="footer__brand">
+        <span class="footer__brand-main">JC<span class="navbar__brand-dot">.</span></span>
+        <span class="footer__brand-sub">software</span>
+      </div>
+
+      <p class="footer__role">Desarrollador Full Stack</p>
+
+      <div class="footer__social">
+        <a href="https://github.com/Julio45321" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/jcesar09/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="mailto:julio45321@gmail.com" class="footer__social-link" aria-label="Correo">
+          <i data-lucide="mail"></i>
+        </a>
+      </div>
+
+      <p class="footer__stack">Angular • Ionic • Firebase</p>
+
+      <p class="site-footer__copy">© 2026 Julio César Ramos</p>
+
+      <a href="#hero" class="footer__top" id="backToTop">
+        Volver arriba <i data-lucide="arrow-up"></i>
+      </a>
+
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</span>
+
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Imagen anterior">
+      <i data-lucide="chevron-left"></i>
+    </button>
+
+    <img class="lightbox__image" id="lightboxImage" src="" alt="">
+
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Imagen siguiente">
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

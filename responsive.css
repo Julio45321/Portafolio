@@ -1,0 +1,358 @@
+/* ==========================================================================
+   RESPONSIVE.CSS — Tablet y Móvil
+   ========================================================================== */
+
+/* ---------- Navbar: tablet y móvil (≤900px) ---------- */
+@media (max-width: 900px) {
+  .navbar__toggle {
+    display: flex;
+  }
+
+  .navbar__menu {
+    position: fixed;
+    top: 72px;
+    right: 0;
+    height: calc(100vh - 72px);
+    width: min(78vw, 320px);
+    background: var(--color-bg-secondary);
+    border-left: 1px solid var(--color-border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+    padding: var(--space-lg) var(--space-md);
+    transform: translateX(100%);
+    transition: transform var(--transition-slow);
+  }
+
+  .navbar__menu.is-open {
+    transform: translateX(0);
+  }
+
+  .navbar__link--cta {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ---------- Tablet (≤1024px) ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --fs-hero: 48px;
+    --fs-title: 34px;
+    --fs-subtitle: 24px;
+  }
+
+  .hero__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    text-align: center;
+  }
+
+  .hero__stack,
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .hero__subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__editor {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .about__panel,
+  .featured__panel,
+  .gallery__panel,
+  .tech__panel,
+  .otros__panel,
+  .contact-container,
+  .process__panel {
+    padding: var(--space-md);
+  }
+
+  .about__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .tech__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .otros__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .featured__col-label {
+    text-align: left;
+  }
+
+  .featured__screenshot {
+    min-height: 180px;
+  }
+
+  .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Móvil (≤640px) ---------- */
+@media (max-width: 640px) {
+  :root {
+    --fs-hero: 36px;
+    --fs-title: 28px;
+    --fs-subtitle: 22px;
+  }
+
+  .hero {
+    padding: calc(var(--space-xl) + 1.5rem) 0 var(--space-lg);
+    min-height: auto;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .editor-window__body {
+    font-size: 0.82rem;
+  }
+
+  .hero__glow {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero__scroll {
+    right: var(--space-sm);
+    bottom: var(--space-md);
+  }
+
+  .scroll-circle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process__cta .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .lightbox__nav {
+    width: 44px;
+    height: 44px;
+  }
+  .lightbox__nav--prev { left: 12px; }
+  .lightbox__nav--next { right: 12px; }
+  .lightbox__close {
+    top: 16px;
+    right: 20px;
+    font-size: 2.1rem;
+  }
+
+  .footer__social {
+    gap: var(--space-sm);
+  }
+
+  .navbar.is-scrolled .navbar__container {
+    height: 56px;
+  }
+}
+
+/* ---------- Móvil pequeño (≤425px) ---------- */
+@media (max-width: 425px) {
+  .hero__title {
+    font-size: 1.85rem;
+  }
+  .tech-pill {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.7rem;
+  }
+
+  .about__photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .featured__stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .featured__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .featured__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer__brand-main {
+    font-size: 1.05rem;
+  }
+
+  .footer__role,
+  .footer__stack,
+  .site-footer__copy {
+    font-size: 0.78rem;
+  }
+}
+
+/* ---------- Móvil pequeño (≤375px) ---------- */
+@media (max-width: 375px) {
+  .container {
+    padding: 0 var(--space-2);
+  }
+
+  .about__cards,
+  .tech__columns,
+  .otros__grid,
+  .featured__columns,
+  .contact__grid,
+  .gallery__grid,
+  .process__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+  }
+
+  .footer__social-link {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* ---------- Móvil muy pequeño (≤320px) ---------- */
+@media (max-width: 320px) {
+  .hero__title {
+    font-size: 1.7rem;
+  }
+
+  .about__panel,
+  .featured__panel,
+  .gallery__panel,
+  .tech__panel,
+  .otros__panel,
+  .contact-container,
+  .process__panel {
+    padding: var(--space-2);
+  }
+}
+
+/* ---------- Timeline: colapsa a una sola columna, línea a la izquierda ---------- */
+@media (max-width: 768px) {
+  .timeline-section__panel {
+    padding: var(--space-md);
+  }
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    padding: var(--space-sm) 0 var(--space-sm) 52px;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content,
+  .timeline-item:nth-child(even) .timeline-content {
+    grid-column: 1;
+  }
+
+  .timeline-item::before {
+    display: none;
+  }
+
+  .timeline-dot {
+    left: 20px;
+    top: var(--space-sm);
+    transform: translate(-50%, 0);
+  }
+
+  .timeline-item:hover .timeline-dot {
+    transform: translate(-50%, 0) scale(1.2);
+  }
+
+  .timeline-content {
+    padding: var(--space-md);
+  }
+}
+
+@media (max-width: 425px) {
+  .timeline-item {
+    padding-left: 44px;
+  }
+
+  .timeline::before {
+    left: 16px;
+  }
+
+  .timeline-dot {
+    left: 16px;
+    width: 17px;
+    height: 17px;
+  }
+
+  .timeline-content__icon {
+    width: 42px;
+    height: 42px;
+  }
+  .timeline-content__icon [data-lucide] {
+    width: 19px;
+    height: 19px;
+  }
+}
+
+/* ---------- Impacto del proyecto ---------- */
+@media (max-width: 1024px) {
+  .impact__panel {
+    padding: var(--space-md);
+  }
+
+  .impact__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .impact__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 425px) {
+  .impact-card {
+    padding: var(--space-md);
+  }
+}

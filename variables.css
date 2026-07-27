@@ -1,0 +1,105 @@
+/* ==========================================================================
+   VARIABLES.CSS — Design System oficial del portafolio
+   Todo el sitio se construye a partir de estos tokens. No se definen
+   colores, tamaños, espacios o radios sueltos fuera de aquí.
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. Colores oficiales ---------- */
+  --bg: #0A192F;              /* fondo principal */
+  --bg-elevated: #111C33;     /* fondo ligeramente más claro, para secciones que quieren distinguirse sutilmente */
+  --card: #112240;            /* fondo de tarjetas / paneles */
+  --primary: #64FFDA;         /* color de marca: botones, links, hover, líneas, iconos, detalles */
+  --primary-hover: #7FFFD4;   /* hover del color principal */
+  --text: #CCD6F6;            /* texto principal */
+  --gray: #8892B0;            /* texto secundario */
+  --border: #233554;          /* bordes */
+
+  /* Gradiente de marca (deriva del color principal, no un color nuevo) */
+  --gradient-accent: linear-gradient(120deg, var(--primary), var(--primary-hover));
+
+  /* Alias semánticos usados en el resto de las hojas de estilo.
+     Todo el sitio sigue referenciando estos nombres; solo cambia
+     a qué color oficial apuntan. */
+  --color-bg-primary: var(--bg);
+  --color-bg-secondary: var(--card);
+  --color-accent-sky: var(--primary);
+  --color-accent-cyan: var(--primary-hover);
+  --color-text: var(--text);
+  --color-text-muted: var(--gray);
+  --color-text-faint: #64708F; /* variante más apagada de --gray, solo para detalles menores */
+  --color-border: var(--border);
+
+  /* ---------- 3. Tipografía ---------- */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif; /* títulos, peso 700 */
+  --font-body: 'Inter', 'Segoe UI', sans-serif;             /* texto, peso 400 */
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;    /* detalles tipo código */
+
+  --fw-heading: 700;
+  --fw-body: 400;
+  --fw-button: 600;
+
+  /* Escala de tamaños fija — no se usan tamaños fuera de esta escala */
+  --fs-hero: 64px;
+  --fs-title: 44px;
+  --fs-subtitle: 28px;
+  --fs-text: 18px;
+  --fs-description: 16px;
+  --fs-small: 14px;
+
+  /* Alias que ya usa el resto del sitio */
+  --fs-hero-title: var(--fs-hero);
+  --fs-hero-subtitle: var(--fs-text);
+  --fs-eyebrow: var(--fs-small);
+  --fs-code: var(--fs-description);
+
+  /* ---------- 4. Escala de espaciados fija ---------- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 128px;
+
+  /* Alias usados en el resto de las hojas de estilo, mapeados a la escala */
+  --space-xs: var(--space-1);  /* 8px */
+  --space-sm: var(--space-2);  /* 16px */
+  --space-md: var(--space-3);  /* 24px */
+  --space-lg: var(--space-5);  /* 48px */
+  --space-xl: var(--space-7);  /* 96px */
+
+  /* ---------- 10. Radios ---------- */
+  --radius-btn: 14px;    /* botones */
+  --radius-card: 18px;   /* tarjetas / paneles */
+  --radius-image: 20px;  /* imágenes / placeholders de foto */
+
+  /* Alias usados en el resto de las hojas de estilo */
+  --radius-sm: var(--radius-btn);
+  --radius-md: var(--radius-card);
+  --radius-lg: var(--radius-image);
+
+  /* ---------- 5. Botones ---------- */
+  --btn-height: 56px;
+  --btn-padding-x: 20px;
+  --btn-font-size: var(--fs-description); /* 16px */
+
+  /* ---------- 6. Tarjetas ---------- */
+  --card-padding: var(--space-4); /* 32px */
+  --card-border: 1px;
+
+  /* ---------- 7. Iconos ---------- */
+  --icon-size: 32px; /* todos los iconos Lucide, mismo tamaño */
+
+  /* ---------- 9. Sombra única para todo el sitio ---------- */
+  --shadow-soft: 0 12px 40px rgba(0, 0, 0, 0.25);
+
+  /* Layout */
+  --container-width: 1200px;
+
+  /* ---------- 8. Movimiento ---------- */
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);      /* botones y hovers */
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-entrance: 0.8s cubic-bezier(0.4, 0, 0.2, 1);  /* entrada de secciones */
+}
