@@ -2,6 +2,11 @@
    RESPONSIVE.CSS — Tablet y Móvil
    ========================================================================== */
 
+/* ---------- Seguridad anti-scroll horizontal ---------- */
+html, body {
+  overflow-x: hidden;
+}
+
 /* ---------- Navbar: tablet y móvil (≤900px) ---------- */
 @media (max-width: 900px) {
   .navbar__toggle {
@@ -22,6 +27,7 @@
     padding: var(--space-lg) var(--space-md);
     transform: translateX(100%);
     transition: transform var(--transition-slow);
+    overflow-y: auto;
   }
 
   .navbar__menu.is-open {
@@ -69,7 +75,10 @@
   .tech__panel,
   .otros__panel,
   .contact-container,
-  .process__panel {
+  .process__panel,
+  .challenges__panel,
+  .timeline-section__panel,
+  .impact__panel {
     padding: var(--space-md);
   }
 
@@ -107,6 +116,16 @@
 
   .process__grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Retos técnicos: una tarjeta por fila, ya no caben 2 cómodas */
+  .challenges__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Problema / Solución: se apilan en vez de ir lado a lado */
+  .challenge-card__body {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -184,6 +203,22 @@
   .navbar.is-scrolled .navbar__container {
     height: 56px;
   }
+
+  /* Estadísticas de Proyecto Destacado: 4 columnas ya no caben bien */
+  .featured__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Padding interno más cómodo para tarjetas dentro de grids ya en 1 columna */
+  .tech__col,
+  .feature-card,
+  .challenge-card,
+  .process__step,
+  .contact-card,
+  .timeline-content,
+  .project-card__body {
+    padding: var(--space-md);
+  }
 }
 
 /* ---------- Móvil pequeño (≤425px) ---------- */
@@ -204,6 +239,10 @@
   .featured__stats {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-md);
+  }
+
+  .featured__screenshot {
+    min-height: 160px;
   }
 
   .featured__actions {
@@ -239,7 +278,8 @@
   .featured__columns,
   .contact__grid,
   .gallery__grid,
-  .process__grid {
+  .process__grid,
+  .challenges__grid {
     grid-template-columns: 1fr;
   }
 
@@ -250,6 +290,30 @@
   .footer__social-link {
     width: 36px;
     height: 36px;
+  }
+
+  .editor-window__body {
+    font-size: 0.75rem;
+  }
+  .code-indent {
+    padding-left: 1rem;
+  }
+
+  /* Tarjetas tipo "fila" (ícono + texto) se apilan en pantallas muy angostas */
+  .feature-card,
+  .contact-card {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-sm);
+  }
+
+  .tech__col,
+  .feature-card,
+  .challenge-card,
+  .process__step,
+  .contact-card,
+  .timeline-content {
+    padding: var(--space-sm);
   }
 }
 
@@ -265,8 +329,27 @@
   .tech__panel,
   .otros__panel,
   .contact-container,
-  .process__panel {
+  .process__panel,
+  .challenges__panel,
+  .timeline-section__panel,
+  .impact__panel {
     padding: var(--space-2);
+  }
+
+  .featured__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Móvil en horizontal (landscape, poca altura) ---------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: calc(var(--space-lg) + 1rem) 0 var(--space-md);
+  }
+
+  .hero__scroll {
+    display: none;
   }
 }
 
